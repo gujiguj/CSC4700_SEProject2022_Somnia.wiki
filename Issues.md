@@ -1,0 +1,2 @@
+# User Interface
+- Stress stat starts from 0 and goes to 100. Therefore the background of the progress bar should be green, and it fills up red. However, if this is set in this way in "Theme Overrides," it changes the other two stat bars to be this way as well so that they are all red at 100.
