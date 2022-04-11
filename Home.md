@@ -9,4 +9,5 @@ Welcome to the CSC4700_SEProject2022_Somnia wiki!
 
 ### Images
 [Todo List Icon](https://www.flaticon.com/free-icons/homework)
+
 [Map Icon](https://www.flaticon.com/free-icons/pin)
