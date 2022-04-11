@@ -12,5 +12,3 @@ Welcome to the CSC4700_SEProject2022_Somnia wiki!
 
 [Map Icon](https://www.flaticon.com/free-icon/placeholder_684908?term=map&related_id=684908)
 
-
-https://www.flaticon.com/free-icons/pin
