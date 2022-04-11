@@ -11,4 +11,6 @@ Welcome to the CSC4700_SEProject2022_Somnia wiki!
 [Todo List Icon](https://www.flaticon.com/free-icon/to-do-list_1560)
 
 [Map Icon](https://www.flaticon.com/free-icon/placeholder_684908?term=map&related_id=684908)
-(https://www.flaticon.com/free-icons/pin)
+
+
+https://www.flaticon.com/free-icons/pin
