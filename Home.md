@@ -8,6 +8,6 @@ Welcome to the CSC4700_SEProject2022_Somnia wiki!
 - Specifically Click Mask--You must go to the top right corner next to the "Scene" tab and press import while you have the image you want to use as a mask selected. It is best if you the image you are using is already a black/white image where the "transparent" parts (the parts you don't want to register as part of the button) are black.
 
 ### Images
-Juliana Goicoechea: Map, Location backgrounds, Phone
-Luis Rosario: Arrows
+- Juliana Goicoechea: Map, Location backgrounds, Phone
+- Luis Rosario: Arrows
 
