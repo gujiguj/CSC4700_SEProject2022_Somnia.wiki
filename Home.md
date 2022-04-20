@@ -12,6 +12,8 @@ Welcome to the CSC4700_SEProject2022_Somnia wiki!
 
 [Students used in classroom BG](http://clipart-library.com/clipart/377932.htm)
 
+[Background used for nighttime/tutorial](https://www.reddit.com/r/oblivion/comments/b3tmvv/glory_of_cyrodil_oc_pixel_art/)
+
 Juliana Goicoechea: Map, Location backgrounds, Phone
 
 Luis Rosario: Arrows
