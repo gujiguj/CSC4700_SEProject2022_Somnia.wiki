@@ -18,3 +18,7 @@ Juliana Goicoechea: Map, Location backgrounds, Phone
 
 Luis Rosario: Arrows
 
+### Fonts
+[Dialog Box](https://www.1001fonts.com/yoster-island-font.html)
+
+[User Interface Boxes](https://www.1001fonts.com/arcadeclassic-font.html)
