@@ -1,11 +1,11 @@
-Welcome to the CSC4700_SEProject2022_Somnia wiki!
-
 ## Credits
 ### Tutorials
 [Dialog box](https://www.youtube.com/watch?v=QEHOiORnXIk)
 
 [TextureButton](https://www.youtube.com/watch?v=pLyKC12MuOw) 
 - Specifically Click Mask--You must go to the top right corner next to the "Scene" tab and press import while you have the image you want to use as a mask selected. It is best if you the image you are using is already a black/white image where the "transparent" parts (the parts you don't want to register as part of the button) are black.
+
+And the many tutorials on [Godot official docs](https://docs.godotengine.org/en/stable/index.html).
 
 ### Images
 [Student used in classroom BG](http://clipart-library.com/clip-art/student-clipart-transparent-3.htm)
@@ -18,7 +18,14 @@ Juliana Goicoechea: Map, Location backgrounds, Phone
 
 Luis Rosario: Arrows
 
-### Fonts
-[Dialog Box](https://www.1001fonts.com/yoster-island-font.html)
+Lucy Wang: Nighttime veins effect
 
-[User Interface Boxes](https://www.1001fonts.com/arcadeclassic-font.html)
+### Fonts
+[Areas with punctuation](https://www.1001fonts.com/yoster-island-font.html)
+
+[Areas without punctuation](https://www.1001fonts.com/arcadeclassic-font.html)
+
+## Audio
+Clay Davis: Tutorial and Nighttime Music
+
+Juliana Goicoechea: Nighttime music editing
